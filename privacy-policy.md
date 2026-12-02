@@ -58,6 +58,8 @@ Information may be shared when necessary to provide a feature you choose to use.
 
 If Twilio automated messaging is enabled, Twilio may process phone numbers and message content to deliver SMS messages.
 
+We do not sell or share SMS opt-in data or personal information with third parties for their own marketing or promotional purposes.
+
 We do not authorize service providers to use information for purposes unrelated to providing their services.
 
 ## 6. Data Storage and Security
